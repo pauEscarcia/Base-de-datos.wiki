@@ -1,4 +1,4 @@
-#Create the model to the database
+
 
 
 | Category      |     Type                   | 
