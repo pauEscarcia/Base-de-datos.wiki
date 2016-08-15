@@ -1,4 +1,4 @@
-#Development in Windows 
+
 ### Step 1: Install packages
 
 The first thing we need to do is to install all the software packages that are going to need during the rest of the installation and deployment process. Type the following commands to do so:
